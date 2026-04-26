@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.container {
+  max-width: 400px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.valid {
+  color: green;
+  font-weight: bold;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.meter {
+  height: 8px;
+  background: #ddd;
+  margin: 10px 0;
+}
+
+#meterBar {
+  height: 100%;
+  width: 0%;
+  background: red;
+  transition: width 0.3s;
+}
+
+.valid {
+  color: green;
+}
